@@ -85,7 +85,7 @@ function Navbar() {
       color="default"
       sx={{
         top: 0,
-        backgroundColor: 'rgba(255, 255, 255, 0.92)',
+        backgroundColor: 'rgba(255, 255, 255, 0.5)',
         backdropFilter: 'blur(10px) saturate(1.2)',
         WebkitBackdropFilter: 'blur(10px) saturate(1.2)',
         boxShadow: '0 1px 0 rgba(0,0,0,0.06), 0 6px 24px -14px rgba(0,0,0,0.18)',

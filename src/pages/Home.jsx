@@ -23,6 +23,8 @@ function Home() {
           height: '100svh',
           overflow: 'hidden',
           color: 'common.white',
+          marginTop: -8,
+          paddingTop: 0,
         }}
       >
         <video
@@ -47,7 +49,7 @@ function Home() {
             position: 'absolute',
             inset: 0,
             background:
-              'linear-gradient(180deg, rgba(0, 58, 62, 0.66) 0%, rgba(0, 58, 62, 0.3) 45%, rgba(0, 42, 45, 0.9) 100%)',
+              'linear-gradient(180deg, rgba(69, 69, 69, 0.13) 0%, rgba(39, 39, 39, 0.3) 45%, rgba(0, 0, 0, 0.6) 100%)',
           }}
         />
         <Container
