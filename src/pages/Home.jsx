@@ -5,10 +5,6 @@ import tramites from '../data/tramites.json'
 import { accesos } from '../data/accesos'
 import IconoSquircle from '../components/IconoSquircle'
 import logoBlanco from '../assets/logos/logo-blanco.svg'
-import hero480 from '../assets/hero/hero-480.webp'
-import hero768 from '../assets/hero/hero-768.webp'
-import hero1200 from '../assets/hero/hero-1200.webp'
-import hero1920 from '../assets/hero/hero-1920.webp'
 
 const accesosRapidos = accesos
   .map((acceso) => ({
@@ -24,34 +20,28 @@ function Home() {
         component="header"
         sx={{
           position: 'relative',
-          minHeight: { xs: '72vh', md: '88vh' },
-          display: 'flex',
-          alignItems: 'flex-end',
+          height: '100svh',
           overflow: 'hidden',
           color: 'common.white',
         }}
       >
-        <picture>
-          <source
-            type="image/webp"
-            srcSet={`${hero480} 480w, ${hero768} 768w, ${hero1200} 1200w, ${hero1920} 1920w`}
-            sizes="100vw"
-          />
-          <Box
-            component="img"
-            src={hero1920}
-            alt=""
-            loading="eager"
-            fetchPriority="high"
-            sx={{
-              position: 'absolute',
-              inset: 0,
-              width: '100%',
-              height: '100%',
-              objectFit: 'cover',
-            }}
-          />
-        </picture>
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          poster="/hero-poster.webp"
+          style={{
+            display: 'block',
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            objectPosition: 'center',
+          }}
+        >
+          <source src="/videos/1280_hero_src.mp4" type="video/mp4" media="(max-width: 767px)" />
+          <source src="/videos/1920_hero_src.mp4" type="video/mp4" />
+        </video>
         <Box
           sx={{
             position: 'absolute',
@@ -60,8 +50,19 @@ function Home() {
               'linear-gradient(180deg, rgba(0, 58, 62, 0.66) 0%, rgba(0, 58, 62, 0.3) 45%, rgba(0, 42, 45, 0.9) 100%)',
           }}
         />
-        <Container maxWidth="lg" sx={{ position: 'relative', py: { xs: 6, md: 9 } }}>
-          <Box sx={{ maxWidth: 760 }}>
+        <Container
+          maxWidth="lg"
+          sx={{
+            position: 'absolute',
+            bottom: 0,
+            left: 0,
+            right: 0,
+            px: 3,
+            pb: { xs: 6, md: 10 },
+            width: '100%',
+          }}
+        >
+          <Box sx={{ maxWidth: 760, width: '100%', mx: 'auto' }}>
             <Typography
               component="h1"
               sx={{
@@ -143,7 +144,7 @@ function Home() {
                   transition: 'transform 160ms ease, box-shadow 160ms ease',
                   '&:hover': {
                     borderColor: 'primary.main',
-                    boxShadow: '0 12px 26px -14px rgba(0, 106, 115, 0.4)',
+                    boxShadow: '0 12px 26px -14px rgba(0, 106, 115, 0.1)',
                     transform: 'translateY(-2px)',
                   },
                 }}
@@ -225,7 +226,7 @@ function Home() {
           </Box>
         </Container>
       </Box>
-*/}
+      */}
 
       <Container maxWidth="lg" sx={{ py: 5 }}>
         <Box
